@@ -25,7 +25,7 @@ async function aiReply(userText) {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${GROQ_API_KEY}` },
       body: JSON.stringify({
-           model:'llama-3.1-8b-instant',
+           model:'openai/gpt-oss-120b',
         max_tokens: 500,
         messages: [
           { role: 'system', content: '你是毛毛測試，高雄房仲昱達的LINE小助理。用繁體中文簡短親切回覆客人。客人問案件時，問清楚區域、房型、預算、車位需求，不要編造案件、價格、地址或專員電話；不確定的說請昱達確認。不要透露完整門牌。' },
